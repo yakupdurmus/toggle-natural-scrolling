@@ -9,11 +9,15 @@ macOS menü çubuğunda (top bar) çalışan, mouse'un Natural Scrolling özelli
 - Natural Scrolling'ı açıp kapatma (switch görünümü)
 - Mevcut durumu gösterir
 
+![Screenshot 1](./image1.png)
+
+![Screenshot 2](./image2.png)
+
 ## Kurulum
 
 1. Terminal'de proje klasörüne gidin:
 ```bash
-cd "/Users/yakupdurmus/Desktop/untitled folder 2"
+cd "toggle-natural-scrolling"
 ```
 
 2. Build script'ini çalıştırılabilir yapın:
